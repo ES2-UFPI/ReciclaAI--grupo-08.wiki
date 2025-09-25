@@ -3,3 +3,203 @@
 # Tecnologias Back-End
 
 # Tecnologias de Banco de Dados
+
+## 1 - Preparação do Ambiente de Trabalho
+
+## 1.1 - Instalação do PostgreSQL
+O primeiro passo é instalar o servidor do PostgreSQL. A maneira mais fácil é usar os instaladores oficiais, que já incluem o servidor e ferramentas essenciais como o pgAdmin.
+
+Passo a passo para instalação no Windows:
+
+1. Acesse o link de download e baixe o instalador para Windows.
+
+2. Execute o instalador. Prossiga com as opções padrão.
+
+3. Em um determinado ponto, o instalador solicitará que você defina uma senha para o superusuário postgres. Anote ela, pois é muito importante. Você precisará dela para tudo.
+
+4. Ao final, o instalador oferecerá a opção de executar o "Stack Builder" para instalar componentes adicionais. Você pode desmarcar esta opção por enquanto.
+
+### 1.2 - Conexaõ com o pgAdmin
+
+pgAdmin é a ferramenta de administração visual mais popular para o PostgreSQL. Ele já vem incluso no instalador do Windows.
+
+1. Abra o pgAdmin 4. Ele pode abrir em uma nova aba do seu navegador.
+2. Na primeira vez, ele pedirá para você definir uma "Master Password". Essa senha é apenas para proteger as senhas de banco de dados que você salvará dentro do pgAdmin, não é a senha do seu banco de dados.
+
+
+## 2 - Exemplo de uso
+
+Vamos criar um pequeno banco de dados para um gerenciador de tarefas (to-do list). Usaremos a ferramenta de query do pgAdmin (clique no servidor > postgres > clique no ícone de query tool, que parece um terminal com um raio).
+
+### Criando banco de dados
+Primeiro, criaremos um novo banco de dados para nosso projeto:
+
+    CREATE DATABASE tarefas_db
+
+Esse comando acima cria um novo banco chamado 'tarefas_db', execute o e reinicie o pgAdmin para que ele mostre esse novo banco, ou vá em databases e refresh.
+
+### Criando a tabela de tarefas
+Dentro de 'tarefas_db' iremos criar uma tabela que armazenará os itens da nossa lista:
+
+    CREATE TABLE tarefas (
+        id SERIAL PRIMARY KEY,
+        titulo VARCHAR(255) NOT NULL,
+        descricao TEXT,
+        concluida BOOLEAN DEFAULT false,
+        data_criacao TIMESTAMP DEFAULT NOW()
+    );
+
+**Termos e seus significados**
+
+| Conceito | Descrição |
+| :--- | :--- |
+| `Primary key` | Significa que esta coluna identifica unicamente cada linha da tabela |
+| `NOT NULL` | Marcador que impede que o campo seja deixado em branco |
+| `Default` | Valor padrão do campo.(No exemplo acima, se não for explicitamente modificado, todas as novas linhas assumem 'concluida' como 'false'.) |
+
+**Tipos em postgree**
+
+| Tipo | Descrição |
+| :--- | :--- |
+| `Serial` | é um tipo especial do Postgres que cria um nunmero inteiro que se auto incrementa |
+| `VARCHAR(255)`| armazena texto com um limite de 255 caracteres. Ideal para títulos. |
+| `TEXT` | Armazena textos de comprimento variável e sem limite prático. |
+| `BOOLEAN` | armazena valores verdadeiros ('true') ou falsos ('false'). |
+| `TIMESTAMP` | armazena data e hora |
+
+### Inserindo dados
+Agora iremos adicionar algumas tarefas à nossa tabela usando o comando 'INSERT'
+
+    INSERT INTO tarefas (titulo, descricao) VALUES
+    ('Aprender SQL Básico', 'Estudar os comandos SELECT, INSERT, UPDATE e DELETE.'),
+    ('Configurar Ambiente de Desenvolvimento', 'Instalar o PostgreSQL e o pgAdmin na minha máquina.'),
+    ('Ler a documentação do projeto', 'Entender a arquitetura e os requisitos iniciais.');
+
+Esse código insere três novas tarefas na tabela `tarefas`.
+Especificamos as colunas que quereremos prencher e depois os valores de cada uma.
+
+### Consultando dados
+
+Para ver os dados que inserimos, usamos o comando SELECT.
+
+    SELECT * FROM tarefas;
+
+Esse comando seleciona TODAS as colunas (*) da tabela `tarefas`.
+
+### Atualizando dados
+Supondo que concluimos a tarefa de configurar o ambiente e precisamos atualizar seu status
+
+    UPDATE tarefas
+    SET concluida = true 
+    WHERE id = 2;
+
+
+  Esse código atualiza a tabela tarefas e define a coluna `concluida` como `true`. Note que é **extremamente importante usar o** `WHERE`, pois ele seleciona a linha. Sem o `WHERE` todas as linhas da coluna `concluida` seriam marcadas com `true`.
+
+### Exluindo dados
+Iremos remover uma tarefa que não é mais necessária:
+
+    DELETE FROM tarefas
+    WHERE id = 3;
+
+## 3 - Exemplo de comunicação com servidor
+
+Um banco de dados é útil apenas quando conseguimos nos comunicar com ele para salvar e ler dados. Existem bibliotecas especificas da linguagem de programação que fazem essa comunicação, são chamados de "driver" ou "connector"
+Em nosso exemplo estaremos utilizando o `psycopg2`, driver PostgreSQL mais popular para python.
+
+Antes de começarmos, será necessário fazer o download do Python, que pode ser encontrado aqui: https://www.python.org/downloads/
+
+Após instalar o python, é hora de prosseguir com a instalação do conector, basta digitar no terminal:
+
+    pip install psycopg2-binary
+
+Depois de instalar o conector, podemos escrever um programa simples em Python para nos comunicar com o PostgreSQL.
+
+import psycopg2
+import os
+
+
+Aqui importamos a biblioteca psycopg2, que faz a conexão com o PostgreSQL, e os, que pode ser usada para ler variáveis de ambiente.
+
+DB_NAME = "tarefas_db"
+DB_USER = "postgres"
+DB_PASS = "sua_senha_segura"
+DB_HOST = "localhost"
+DB_PORT = "5432"
+
+
+Essas variáveis guardam os dados de conexão com o banco: nome do banco, usuário, senha, host e porta.
+
+def main():
+    conn = None
+    try:
+
+
+Definimos a função principal e usamos try para capturar possíveis erros.
+
+        conn = psycopg2.connect(
+            dbname=DB_NAME,
+            user=DB_USER,
+            password=DB_PASS,
+            host=DB_HOST,
+            port=DB_PORT
+        )
+        print("Conexão com o PostgreSQL bem-sucedida!")
+
+
+Aqui abrimos a conexão com o banco de dados. Se funcionar, mostramos uma mensagem confirmando.
+
+        cur = conn.cursor()
+
+
+Criamos um cursor, que é usado para enviar comandos SQL ao banco.
+
+        print("\n--- Tarefas Atuais ---")
+        cur.execute("SELECT id, titulo, concluida FROM tarefas ORDER BY id;")
+        for record in cur.fetchall():
+            print(f"ID: {record[0]}, Título: {record[1]}, Concluída: {record[2]}")
+
+
+Com o cursor, executamos uma consulta que busca todas as tarefas e imprimimos os resultados.
+
+        print("\n--- Inserindo nova tarefa ---")
+        nova_tarefa_titulo = "Escrever código de exemplo"
+        nova_tarefa_descricao = "Criar um script Python para conectar ao Postgres."
+        cur.execute(
+            "INSERT INTO tarefas (titulo, descricao) VALUES (%s, %s);",
+            (nova_tarefa_titulo, nova_tarefa_descricao)
+        )
+        conn.commit()
+        print("Nova tarefa inserida com sucesso!")
+
+
+Aqui inserimos uma nova tarefa usando parâmetros seguros (%s) e confirmamos a operação com commit().
+
+        cur.close()
+
+
+Fechamos o cursor após terminar as operações.
+
+    except Exception as e:
+        print(f"Ocorreu um erro: {e}")
+    finally:
+        if conn is not None:
+            conn.close()
+            print("\nConexão com o PostgreSQL fechada.")
+
+
+Se acontecer algum erro, mostramos a mensagem. No finally, garantimos que a conexão seja fechada sempre.
+
+    if __name__ == "__main__":
+        main()
+
+
+Por fim, chamamos a função principal para executar o programa.
+
+Programa completo:
+[Exemplo_postgre.py](https://github.com/user-attachments/files/22541462/Exemplo_postgre.py)
+
+## 4 - Conclusão
+
+Com isso, vimos todo o processo necessário para trabalhar com o PostgreSQL em um projeto: desde a instalação do servidor e do pgAdmin, passando pela criação de banco de dados, tabelas e comandos básicos em SQL, até a comunicação prática entre uma aplicação Python e o banco utilizando o psycopg2.
+
