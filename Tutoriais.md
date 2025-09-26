@@ -107,7 +107,7 @@ useEffect(() => {
 ## Vídeo-aulas: 
 * [Parte 1: Apresentação e instalações básicas do Nodejs e pnpm](https://youtu.be/PjX-KAyk-uI)
 * [PArte 2: Configuração do projeto React + TypeScript usando Vite e pnpm](https://youtu.be/-W-KmTOwJ2k)
-# [PArte 3: Mostrando estrutura típica de um projeto React e mostrando exemplos de código](https://youtu.be/3CsRJ7urYEM)
+* [PArte 3: Mostrando estrutura típica de um projeto React e mostrando exemplos de código](https://youtu.be/3CsRJ7urYEM)
 
 # Tecnologias Back-End
 
