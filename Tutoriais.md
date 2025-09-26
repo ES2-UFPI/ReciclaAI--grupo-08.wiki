@@ -389,6 +389,8 @@ Este documento concentra o conteúdo mínimo necessário para iniciar o desenvol
 
 # Tecnologias de Banco de Dados
 
+Videoaula: https://youtu.be/SVWvHxCtmFE
+
 ## 1 - Preparação do Ambiente de Trabalho
 
 ## 1.1 - Instalação do PostgreSQL
