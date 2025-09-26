@@ -1,4 +1,78 @@
 # Tecnologias Front-End
+O front-end é a cara do nosso projeto, cuja plataforma é web. Essa camada é vital pois será é a principal responsável pela experiência do usuário e é ela que deverá abstrair os processamentos internos do back-end e do banco de dados, transparecendo para o usuário como um sistema fluido, poderoso, moderno e confiável.
+
+## Fundamentos de Front-end (HTML e CSS)
+### HTML (HyperText Markup Language)
+É a espinha dorsal de qualquer página web. Define a semântica e a estrutura lógica do conteúdo usando tags (ex: `<header>, <p>, <a>`). O navegador usa o HTML para construir a árvore DOM (Document Object Model) com a qual o JavaScript e o CSS interagem.
+
+### CSS (Cascading Style Sheets)
+Controla a apresentação visual dos elementos HTML, separando o conteúdo da estética. Define layouts (Flexbox, Grid), cores, tipografia, e a responsividade da interface para diferentes dispositivos.
+
+## Node.js
+É um ambiente de execução que permite que o JavaScript seja executado fora do navegador, usando o motor V8 do Google Chrome. Isso é crucial para rodar o servidor de desenvolvimento (que constrói e serve sua aplicação React) e para tarefas de back-end (como APIs). Nesse projeto em específico,usaremos o Node apenas para o front.
+
+### Instalação
+> 1. Acesse [o site oficial](https://nodejs.org/en/download);
+> 2. Selecione suas opções de sistema operacional e método de instalação;
+> 3. Baixe e instale a versão LTS (Long-Term Support) mais recente;
+> 4. Opte entre gerenciadores de pacote npm, pnpm ou yarn;
+> 5. Verifique se a instalação foi bem sucedida:
+> `node -v` e `npm -v`;
+
+### npm vs. pnpm
+São ferramentas essenciais para gerenciar as dependências do projeto (bibliotecas e pacotes de terceiros). O npm é o padrão, que já vem instalado junto com a instalçao do Node. Já o pnpm é mais rápido e eficiente em disco, pois utiliza um repositório de conteúdo global (content-addressable store), onde cada pacote é instalado apenas uma vez e os projetos usam links simbólicos, economizando muito espaço.
+ 
+Existem outras vantagens na utilização do pnpm, por isso é mais recomendável, no entanto a escolha é pessoal e é preciso destacar que não é indicado usar os dois de forma alternada em um mesmo projeto. Portanto, se escolher um ou outro, permaneça utilizando-o até o fim. Instalação do pnpm através do npm:
+
+`npm install -g pnpm`
+Para outras maneiras de instalar o pnpm consulte a [documentação oficial](https://pnpm.io/)
+
+### Vite
+É um bundler (empacotador) de nova geração. Seu principal diferencial é o uso de módulos ES nativos para servir o código no ambiente de desenvolvimento, resultando em um tempo de inicialização quase instantâneo e atualizações rápidas (Hot Module Replacement - HMR). É o substituto moderno de ferramentas como Webpack e Create React App. Sua utilização facilita a criação de projetos, como mostraremos na vídeo aula.
+
+## TypeScript (TS) e TSX
+O TS adiciona tipos estáticos explícitos (ex: string, number, boolean) ao JavaScript, famoso por sua fraca tipagem e pelos erros que podem ser causados por causa disso. O código TS é compilado para JavaScript puro, então não há grandes diferenças entre os dois. Se você já possui conhecimentos em JS, o TS não representará problema algum. Ele atua como um sistema de documentação viva e um detector de erros em tempo de desenvolvimento, garantindo uma experiência mais confiável de programação.
+
+Por outro lado, o TSX é uma extensão de arquivo que permite usar a sintaxe JSX (JavaScript XML) junto com a tipagem do TypeScript. A tipagem é crucial para garantir que as props (propriedades) passadas entre os componentes estejam corretas.
+
+Como fazer uma tipagem de prop:
+
+´´´
+// Definindo a interface (contrato) das propriedades
+interface BotaoProps {
+  texto: string;
+  onClick: (evento: React.MouseEvent) => void; // Tipagem para função de clique
+}
+
+// Componente recebe as props tipadas
+const Botao = ({ texto, onClick }: BotaoProps) => {
+  return <button onClick={onClick}>{texto}</button>;
+};
+´´´
+
+## React para Web
+O React é uma biblioteca focada na camada de visualização. Seu conceito chave é o Virtual DOM, uma representação em memória da UI que permite ao React otimizar a atualização da DOM real, garantindo performance. Você constrói a UI como uma árvore de componentes independentes e reutilizáveis.
+
+### Criação rápida de projeto (Vite + TypeScript):
+```pnpm create vite meu-projeto-react --template react-ts
+cd meu-projeto-react
+pnpm install 
+pnpm run dev
+```
+Para uma criação mais detalhada, confira a vídeo aula.
+### Principais Pacotes e Funções do React
+#### React Router DOM (Navegação):
+Permite mapear URLs do navegador para componentes específicos, criando a sensação de múltiplas páginas dentro de uma única aplicação (Single Page Application - SPA). Componentes como `<BrowserRouter>, <Routes> e <Route>` gerenciam a transição e o estado da URL.
+
+#### O useState
+É o hook mais básico para adicionar estado local a um componente funcional. Ele retorna um array com o valor atual do estado e uma função para atualizá-lo. A chamada dessa função dispara a re-renderização do componente.
+
+
+
+## Vídeo-aulas: 
+* [Parte 1: Apresentação e instalações básicas do Nodejs e pnpm](https://youtu.be/PjX-KAyk-uI)
+* [PArte 2: Configuração do projeto React + TypeScript usando Vite e pnpm](https://youtu.be/-W-KmTOwJ2k)
+# [PArte 3: Mostrando estrutura típica de um projeto React e mostrando exemplos de código](https://youtu.be/3CsRJ7urYEM)
 
 # Tecnologias Back-End
 
