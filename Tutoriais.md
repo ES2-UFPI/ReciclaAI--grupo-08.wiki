@@ -37,7 +37,7 @@ Por outro lado, o TSX é uma extensão de arquivo que permite usar a sintaxe JSX
 
 Como fazer uma tipagem de prop:
 
-´´´
+```
 // Definindo a interface (contrato) das propriedades
 interface BotaoProps {
   texto: string;
@@ -48,7 +48,7 @@ interface BotaoProps {
 const Botao = ({ texto, onClick }: BotaoProps) => {
   return <button onClick={onClick}>{texto}</button>;
 };
-´´´
+```
 
 ## React para Web
 O React é uma biblioteca focada na camada de visualização. Seu conceito chave é o Virtual DOM, uma representação em memória da UI que permite ao React otimizar a atualização da DOM real, garantindo performance. Você constrói a UI como uma árvore de componentes independentes e reutilizáveis.
@@ -66,8 +66,43 @@ Permite mapear URLs do navegador para componentes específicos, criando a sensa�
 
 #### O useState
 É o hook mais básico para adicionar estado local a um componente funcional. Ele retorna um array com o valor atual do estado e uma função para atualizá-lo. A chamada dessa função dispara a re-renderização do componente.
+Exemplo:
+```
+// [valor, setValor]
+const [nome, setNome] = useState('Visitante'); 
+// Quando setNome é chamado, o componente re-renderiza com o novo valor.
+```
 
+#### Renderização Condicional
+Permite que o React retorne diferentes elementos com base em uma condição (if/else). É fundamental para exibir o estado da aplicação (ex: mostrando um spinner de "Carregando" ou o conteúdo final). Como utilizar:
 
+* Operador Ternário (? :): Ideal para escolher entre dois caminhos.
+```
+// Se a busca terminou, mostra o resultado, senão, mostra "Buscando..."
+{buscaConcluida ? <ResultadoDados /> : <p>Buscando...</p>}
+```
+* Operador Lógico AND (&&): Ideal para renderizar um bloco de código opcional ou uma notificação.
+```
+// Só renderiza o alerta se for admin
+{usuario.role === 'admin' && <AlertaAdmin />}
+```
+
+### O useEffect e as Requisições
+O useEffect sincroniza um componente com um sistema externo, ideal para situações como buscar dados em API, gerenciar eventos do navegador (assinaturas) ou atualizar manualmente o DOM. É o lugar onde você executa operações com efeitos colaterais (side effects). O array de dependências ([]) garante que o efeito não rode infinitamente.
+
+#### Axios e Fetch
+São as ferramentas para fazer chamadas assíncronas (via `async/await ou .then()`).
+O `fetch` é nativo, mas exige duas chamadas .then() para converter a resposta para JSON.
+Já o `axios` é popularmente usado por simplificar o processo (já converte para JSON automaticamente) e oferecer recursos como interceptors (para adicionar tokens de autenticação a todas as requisições). Essa será nossa opção mais importante na comunicação com o backend.
+
+Como usar:
+```
+useEffect(() => {
+  // Funções assíncronas devem ser criadas dentro do useEffect
+  const buscar = async () => { /* lógica de fetch/axios */ };
+  buscar();
+}, []); // Rodará uma vez, no momento que o componente é montado.
+```
 
 ## Vídeo-aulas: 
 * [Parte 1: Apresentação e instalações básicas do Nodejs e pnpm](https://youtu.be/PjX-KAyk-uI)
