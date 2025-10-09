@@ -30,7 +30,7 @@ Exemplo construído a partir dos dados do repositório do projeto QuizMania (ES2
 | **Data de Término** |  16/10/2025|
 | **Total de Pontos** |  |
 | **Duração** |  |
-| **Líder** |  |
+| **Líder** |  Lucas Mendes |
 
 ---
 
@@ -38,9 +38,9 @@ Exemplo construído a partir dos dados do repositório do projeto QuizMania (ES2
 
 | Papel | Nome |
 |--------|------|
-| Dono do Produto, Desenvolvedor e Revisor |  |
-| Desenvolvedor e Revisor |  |
-| Desenvolvedor e Revisor |  |
+| Dono do Produto, Desenvolvedor e Revisor | Maria do Rosário  |
+| Desenvolvedor e Revisor | Bernardo Ribeiro |
+| Desenvolvedor e Revisor | Lucas Mendes |
 
 ---
 
