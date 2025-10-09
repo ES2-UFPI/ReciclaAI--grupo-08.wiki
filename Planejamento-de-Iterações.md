@@ -26,8 +26,8 @@ Exemplo construído a partir dos dados do repositório do projeto QuizMania (ES2
 
 | Descrição | Valor |
 |------------|--------|
-| **Data de Início** |  |
-| **Data de Término** |  |
+| **Data de Início** |  09/10/2025|
+| **Data de Término** |  16/10/2025|
 | **Total de Pontos** |  |
 | **Duração** |  |
 | **Líder** |  |
