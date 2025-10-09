@@ -8,6 +8,10 @@ Essa separação permite manter o código organizado, facilitar testes, e dar fl
 
 <img src="https://github.com/ES2-UFPI/ReciclaAI--grupo-08/blob/main/arquitetura%20MVC.png" width="480" height="270"/>
 
+### Relação entre as entidades e fluxo
+
+<img src="https://github.com/ES2-UFPI/ReciclaAI--grupo-08/blob/main/Untitled%20Diagram.drawio.png" width="480" height="270"/>
+
 ## Integração das Ferramentas
 
 * Camada de Apresentação (View)
