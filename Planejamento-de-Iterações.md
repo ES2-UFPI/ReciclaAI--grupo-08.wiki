@@ -15,7 +15,8 @@ Exemplo construído a partir dos dados do repositório do projeto QuizMania (ES2
 
 | Data | Versão | Descrição | Autor |
 |------|---------|------------|--------|
-| 06/10/25 | 0.1 | Sprint 1: Planejamento |  |
+| 06/10/25 | 0.1 | Sprint 1: Planejamento | Geyldson Lucas |
+| 14/10/25 | 0.1 | Sprint 1: Revisão de Planejamento | Geyldson Lucas e Maria |
 
 
 ---
@@ -38,9 +39,9 @@ Exemplo construído a partir dos dados do repositório do projeto QuizMania (ES2
 
 | Papel | Nome |
 |--------|------|
-| Dono do Produto, Desenvolvedor e Revisor | [Maria](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues?q=is%3Aissue%20state%3Aopen%20author%3Aastromar2187) |
-| Desenvolvedor e Revisor | [Bernardo Ribeiro](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues?q=is%3Aissue%20state%3Aopen%20author%3Abernardoribeiro13) |
-| Desenvolvedor e Revisor | [Geyldson Lucas Mendes](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues?q=is%3Aissue%20state%3Aopen%20author%3AGeyldsonLucas) |
+| Dono do Produto, Desenvolvedor e Revisor | [Maria](https://github.com/astromar2187) |
+| Desenvolvedor e Revisor | [Bernardo Ribeiro](https://github.com/bernardoribeiro13) |
+| Desenvolvedor e Revisor | [Geyldson Lucas Mendes](https://github.com/GeyldsonLucas) |
 
 ---
 
