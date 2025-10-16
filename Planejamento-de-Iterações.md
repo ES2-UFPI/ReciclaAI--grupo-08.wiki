@@ -38,9 +38,9 @@ Exemplo construído a partir dos dados do repositório do projeto QuizMania (ES2
 
 | Papel | Nome |
 |--------|------|
-| Dono do Produto, Desenvolvedor e Revisor | Maria do Rosário  |
-| Desenvolvedor e Revisor | Bernardo Ribeiro |
-| Desenvolvedor e Revisor | Lucas Mendes |
+| Dono do Produto, Desenvolvedor e Revisor | [Maria](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues?q=is%3Aissue%20state%3Aopen%20author%3Aastromar2187) |
+| Desenvolvedor e Revisor | [Bernardo Ribeiro](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues?q=is%3Aissue%20state%3Aopen%20author%3Abernardoribeiro13) |
+| Desenvolvedor e Revisor | [Geyldson Lucas Mendes](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues?q=is%3Aissue%20state%3Aopen%20author%3AGeyldsonLucas) |
 
 ---
 
@@ -48,11 +48,9 @@ Exemplo construído a partir dos dados do repositório do projeto QuizMania (ES2
 
 | Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada |
 |---------------|------------|---------|---------|--------------|-------------|
-| |  | |  |  | ☐ |
-| |  | |  |  | ☐ |
-| |  | |  |  | ☐ |
-|  |  |  |  |  | ☐ |
-
+| [Cadastro de usuário](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/10) | Eu como produtor/coletor/cooperativa gostaria de me cadastrar no aplicativo de acordo com meu perfil de usuário. | [#19](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/19), [#20](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/20), [#21](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/21) | 30 | [Geyldson Lucas Mendes](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues?q=is%3Aissue%20state%3Aopen%20author%3AGeyldsonLucas), [Bernardo Ribeiro](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues?q=is%3Aissue%20state%3Aopen%20author%3Abernardoribeiro13) e [Maria](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues?q=is%3Aissue%20state%3Aopen%20author%3Aastromar2187) | ☐ |
+| [Criação de Carga](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/13) | Eu como produtor devo especificar o tipo de resíduo que enviarei para coleta. | [#22](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/22), [#24](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/24), [#25](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/25) | 26 | [Geyldson Lucas Mendes](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues?q=is%3Aissue%20state%3Aopen%20author%3AGeyldsonLucas), [Bernardo Ribeiro](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues?q=is%3Aissue%20state%3Aopen%20author%3Abernardoribeiro13) e [Maria](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues?q=is%3Aissue%20state%3Aopen%20author%3Aastromar2187) | ☐ |
+| [Agendamento de Coleta com data e hora.](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/1) | Eu, como produtor de resíduos recicláveis, desejo poder cadastrar no sistema uma solicitação de coleta com data e hora que me for mais conveniente, para que eu possa organizar minha agenda e fazer da coleta seletiva parte do meu dia-a-dia. | [#27](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/27), [#28](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/28) | 12 | [Bernardo Ribeiro](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues?q=is%3Aissue%20state%3Aopen%20author%3Abernardoribeiro13) e [Maria](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues?q=is%3Aissue%20state%3Aopen%20author%3Aastromar2187) | ☐ |
 ---
 
 ### Avaliação do Desempenho
