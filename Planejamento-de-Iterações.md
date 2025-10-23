@@ -58,9 +58,9 @@ Exemplo construído a partir dos dados do repositório do projeto QuizMania (ES2
 
 | Membro | Desempenho | Avaliação |
 |---------|-------------|------------|
-| – | – | – |
-| – | – | – |
-| – | – | – |
+| [Bernardo Ribeiro](https://github.com/bernardoribeiro13) | – | – |
+| [Geyldson Lucas Mendes](https://github.com/GeyldsonLucas) | – | – |
+| [Maria](https://github.com/astromar2187) | – | – |
 
 ---
 
