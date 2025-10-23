@@ -68,18 +68,29 @@ Exemplo construído a partir dos dados do repositório do projeto QuizMania (ES2
 
 **Planejado:**  
 
+Cadastro de usuário:
 - [#19](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/19) - Criar tela de Cadastro de usuários
 - [#20](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/20) - Criar modelos de usuário
 - [#21](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/21) - Criar diagramas e tabelas do banco de dados
+
+Criação de Carga:
 - [#22](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/22) - Criar telas de registro de carga
 - [#24](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/24) - Criar modelos de resíduos e cargas
 - [#25](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/25) - Criar tabelas de residuos e cargas
+
+Agendamento de coleta:
 - [#27](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/27) - Criar tela de agendamento de coleta
 - [#28](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/28) - Criar Endpoint para agendar coleta 
 
-**Implementado:**  
+**Histórias 100% Implementadas: **  
+- Cadastro de usuários
 
-- Todas, menos a [#28](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/28) - Criar Endpoint para agendar coleta
+**Histórias não implementadas ou não finalizadas:**
+- Criação de Carga (Falta 1/3):
+-- [#25](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/25) - Criar tabelas de residuos e cargas
+
+- Agendamento de coleta (Falta 1/2):
+-- [#28](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/28) - Criar Endpoint para agendar coleta
 
 ### Sprint Retrospective
 
