@@ -82,15 +82,15 @@ Agendamento de coleta:
 - [#27](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/27) - Criar tela de agendamento de coleta
 - [#28](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/28) - Criar Endpoint para agendar coleta 
 
-**Histórias 100% Implementadas: **  
+**Histórias 100% Implementadas:**  
 - Cadastro de usuários
 
 **Histórias não implementadas ou não finalizadas:**
 - Criação de Carga (Falta 1/3):
--- [#25](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/25) - Criar tabelas de residuos e cargas
+* * [#25](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/25) - Criar tabelas de residuos e cargas
 
 - Agendamento de coleta (Falta 1/2):
--- [#28](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/28) - Criar Endpoint para agendar coleta
+* * [#28](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/28) - Criar Endpoint para agendar coleta
 
 ### Sprint Retrospective
 
