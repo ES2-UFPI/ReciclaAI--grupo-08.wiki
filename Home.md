@@ -1,7 +1,7 @@
 # Wiki do projeto ReciclaAí do grupo 08.
 Seja bem-vindo!
 <br>
-<img src="https://github.com/ES2-UFPI/ReciclaAI--grupo-08/blob/main/logo_v2.svg" width="1200" height="200"/>
+<img src="https://github.com/ES2-UFPI/ReciclaAI--grupo-08/blob/main/FRONT-END/public/mais%20um%20logo%20recicla%20a%C3%AD.svg" width="1200" height="200"/>
 ##
 
 ## Visão Geral do Projeto
