@@ -66,41 +66,79 @@ Exemplo construído a partir dos dados do repositório do projeto QuizMania (ES2
 
 ### Sprint Review
 
-**Planejado:**  
+# Documentação: Retrospectiva e Encerramento da Iteração I
 
-* Cadastro de usuário:
-* *  [#19](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/19) - Criar tela de Cadastro de usuários
-* *  [#20](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/20) - Criar modelos de usuário
-* *  [#21](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/21) - Criar diagramas e tabelas do banco de dados
-
-* Criação de Carga:
-* *  [#22](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/22) - Criar telas de registro de carga
-* *  [#24](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/24) - Criar modelos de resíduos e cargas
-* *  [#25](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/25) - Criar tabelas de residuos e cargas
-
-* Agendamento de coleta:
-* *  [#27](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/27) - Criar tela de agendamento de coleta
-* *  [#28](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/28) - Criar Endpoint para agendar coleta 
-
-**Histórias 100% Implementadas:**  
-- Cadastro de usuários
-
-**Histórias não implementadas ou não finalizadas:**
-- Criação de Carga (Falta 1/3):
-* * [#25](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/25) - Criar tabelas de residuos e cargas
-
-- Agendamento de coleta (Falta 1/2):
-* * [#28](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/28) - Criar Endpoint para agendar coleta
-
-### Sprint Retrospective
-
-**Problemas:**  
-–  
-
-**Ações:**  
-–  
+Este documento registra os resultados e aprendizados da primeira iteração do projeto, cobrindo as reuniões de Sprint Review e Sprint Retrospective.
 
 ---
+
+## Sprint Review
+
+### O que foi planejado?
+
+Para a Iteração I, o time planejou concluir as seguintes Histórias de Usuário e tarefas:
+
+**Cadastro de Usuário**
+* `#19`: Criar tela de Cadastro de usuários
+* `#20`: Criar modelos de usuário
+* `#21`: Criar diagramas e tabelas do banco de dados (Usuário)
+
+**Criação de Carga**
+* `#22`: Criar telas de registro de carga
+* `#24`: Criar modelos de resíduos e cargas
+* `#25`: Criar tabelas de resíduos e cargas
+
+**Agendamento de Coleta**
+* `#27`: Criar tela de agendamento de coleta
+* `#28`: Criar Endpoint para agendar coleta
+
+### O que foi implementado?
+
+Ao final da Iteração, a equipe conseguiu entregar os seguintes itens:
+
+**Histórias 100% Concluídas:**
+
+* ** Cadastro de Usuário**
+    * `#19`: Tela de Cadastro de usuários (Front-end).
+    * `#20`: Modelos de usuário (Backend).
+    * `#21`: Diagramas e tabelas do banco de dados (Backend).
+
+**Histórias Parcialmente Concluídas (ou Não Iniciadas):**
+
+* ** Criação de Carga (Progresso: 2/3)**
+    * `Concluído (#22)`: Criar telas de registro de carga (Front-end).
+    * `Concluído (#24)`: Criar modelos de resíduos e cargas (Backend - Planejamento).
+    * `Não Concluído (#25)`: Criar tabelas de resíduos e cargas (Backend - Implementação).
+
+* ** Agendamento de Coleta (Progresso: 1/2)**
+    * `Concluído (#27)`: Criar tela de agendamento de coleta (Front-end).
+    * `Não Concluído (#28)`: Criar Endpoint para agendar coleta (Backend).
+
+*(Observação: Os itens não concluídos (#25 e #28) serão repriorizados para a Iteração II.)*
+
+---
+
+## Sprint Retrospective
+
+### Problemas
+
+A equipe identificou os seguintes pontos de atrito e problemas durante a Iteração I:
+
+1.  **Planejamento e Modelagem:** Foi gasto um tempo considerável (maior que o esperado) na fase de planejamento e em múltiplas discussões e alterações sobre os modelos de dados (refletido no atraso da *issue* `#25`).
+2.  **Atraso no Backend:** Como consequência do problema anterior, o atraso na definição dos modelos e tabelas impactou diretamente o início da implementação dos endpoints planejados (como a *issue* `#28`).
+3.  **Gestão de Pull Requests (PRs):**
+    * **Processo Incompleto:** Embora a equipe tenha tido sucesso em adotar o método de criar *branches* para cada *issue* e abrir PRs para a *branch dev*, falhamos em um ponto crucial: a vinculação dos PRs aos números das *issues* correspondentes.
+    * **Revisões Pendentes:** Identificamos que vários PRs que foram abertos não foram revisados ou aprovados (merged) a tempo, ficando parados e atrasando a integração.
+
+### Ações
+
+Com base nos problemas identificados, a equipe se compromete com as seguintes ações para a Iteração II:
+
+1.  **Priorização do Backend:** Para compensar o atraso, o desenvolvimento do backend (finalização das *issues* `#25` e `#28`) será a prioridade máxima na próxima Sprint.
+2.  **Reforço de Equipe no Backend:** Alocar mais membros da equipe (reforçar a força de trabalho) para atuar diretamente no desenvolvimento do backend e acelerar as entregas.
+3.  **Melhoria no Processo de PR (Obrigatório):**
+    * **Vincular Issues:** Tornar obrigatória a vinculação de todos os PRs às suas *issues*.
+    * **Agilizar Revisões:** Estabelecer um processo mais ágil de *code review*, definindo responsáveis diretos pela aprovação ou solicitando revisões ativamente para evitar que PRs fiquem pendentes.
 
 ## 2ª Iteração
 –  
