@@ -1,13 +1,6 @@
 # Planejamento das Iterações
 
-Exemplo construído a partir dos dados do repositório do projeto QuizMania (ES2 turma 2020-1): *Link*
-
----
-
-## Atalhos
-- [1ª Iteração](##1ª Iteração)
-- [2ª Iteração](##2ª Iteração)
-- [3ª Iteração](#3-iteracao)
+Exemplo construído a partir dos dados do repositório do projeto QuizMania (ES2 turma 2020-1).
 
 ---
 
