@@ -5,8 +5,8 @@ Exemplo construído a partir dos dados do repositório do projeto QuizMania (ES2
 ---
 
 ## Atalhos
-- [1ª Iteração](#1-iteracao)
-- [2ª Iteração](#2-iteracao)
+- [1ª Iteração](## 1ª Iteração)
+- [2ª Iteração](## 2ª Iteração)
 - [3ª Iteração](#3-iteracao)
 
 ---
@@ -140,8 +140,34 @@ Com base nos problemas identificados, a equipe se compromete com as seguintes a�
     * **Vincular Issues:** Tornar obrigatória a vinculação de todos os PRs às suas *issues*.
     * **Agilizar Revisões:** Estabelecer um processo mais ágil de *code review*, definindo responsáveis diretos pela aprovação ou solicitando revisões ativamente para evitar que PRs fiquem pendentes.
 
+---
+
 ## 2ª Iteração
-–  
+
+### Informações de Sprint
+
+| Descrição | Valor |
+|------------|--------|
+| **Data de Início** |  06/11/2025|
+| **Data de Término** |  20/11/2025|
+| **Total de Pontos** |  |
+| **Duração** | 2 semanas |
+| **Líder** |  Maria do Rosário |
 
 ---
+
+### Papéis
+
+| Papel | Nome |
+|--------|------|
+| Dono do Produto, Desenvolvedor e Revisor | [Maria](https://github.com/astromar2187) |
+| Desenvolvedor e Revisor | [Bernardo Ribeiro](https://github.com/bernardoribeiro13) |
+| Desenvolvedor e Revisor | [Geyldson Lucas Mendes](https://github.com/GeyldsonLucas) |
+
+---
+
+### História Planejada do Sprint
+
+| Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada |
+|---------------|------------|---------|---------|--------------|-------------|
 
