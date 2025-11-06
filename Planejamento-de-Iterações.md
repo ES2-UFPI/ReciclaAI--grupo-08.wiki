@@ -170,4 +170,5 @@ Com base nos problemas identificados, a equipe se compromete com as seguintes a�
 
 | Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada |
 |---------------|------------|---------|---------|--------------|-------------|
-
+|Criação de Carga| Eu como produtor devo especificar o tipo de resíduo que enviarei para coleta | [#24](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/24) | 8 | [Bernardo Ribeiro](https://github.com/bernardoribeiro13) | |
+| [Agendamento de Coleta com data e hora.](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/1) | Eu, como produtor de resíduos recicláveis, desejo poder cadastrar no sistema uma solicitação de coleta com data e hora que me for mais conveniente, para que eu possa organizar minha agenda e fazer da coleta seletiva parte do meu dia-a-dia. | [#28](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/28) | 12 | [Bernardo Ribeiro](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues?q=is%3Aissue%20state%3Aopen%20author%3Abernardoribeiro13)| [] |
