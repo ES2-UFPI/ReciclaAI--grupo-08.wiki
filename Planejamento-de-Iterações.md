@@ -210,6 +210,6 @@ Durante esta sprint, enfrentamos atrasos significativos nas entregas do backend,
 |---------|-------------|------------|
 | [Bernardo Ribeiro](https://github.com/bernardoribeiro13) |  |  |
 | [Geyldson Lucas Mendes](https://github.com/GeyldsonLucas) |  |  |
-| [Maria](https://github.com/astromar2187) | Excelente |  |
+| [Maria](https://github.com/astromar2187) |  |  |
 
 ---
