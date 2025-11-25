@@ -176,12 +176,17 @@ Com base nos problemas identificados, a equipe se compromete com as seguintes a�
 Durante esta sprint, enfrentamos atrasos significativos nas entregas do backend, que, somados a uma comunicação limitada entre as equipes, comprometeram diretamente a integração com o frontend. Além disso, falhas recorrentes no script de CI dificultaram e atrasaram o fluxo de pull requests ao longo de grande parte da iteração, impactando o ritmo de desenvolvimento e validação das funcionalidades planejadas.
 
 ## Testes
-| Equipe |  Responsável | Links |
-| Backend | [Bernardo Ribeiro](https://github.com/bernardoribeiro13) | https://github.com/ES2-UFPI/ReciclaAI--grupo-08/blob/dev/BACK-END/usuarios/tests.py, https://github.com/ES2-UFPI/ReciclaAI--grupo-08/blob/dev/BACK-END/residuos/tests.py, https://github.com/ES2-UFPI/ReciclaAI--grupo-08/blob/dev/BACK-END/carga/tests.py |
-| Backend | [Geyldson Lucas Mendes](https://github.com/GeyldsonLucas) | https://github.com/ES2-UFPI/ReciclaAI--grupo-08/blob/lucas%231/core/tests.py |
-| Frontend | [Maria](https://github.com/astromar2187) | https://github.com/ES2-UFPI/ReciclaAI--grupo-08/blob/dev/FRONT-END/testes/auth.test.tsx |
+
+| Equipe    | Responsável | Links |
+|-----------|-------------|-------|
+| Backend   | [Bernardo Ribeiro](https://github.com/bernardoribeiro13) | https://github.com/ES2-UFPI/ReciclaAI--grupo-08/blob/dev/BACK-END/usuarios/tests.py, https://github.com/ES2-UFPI/ReciclaAI--grupo-08/blob/dev/BACK-END/residuos/tests.py, https://github.com/ES2-UFPI/ReciclaAI--grupo-08/blob/dev/BACK-END/carga/tests.py |
+| Backend   | [Geyldson Lucas Mendes](https://github.com/GeyldsonLucas) | https://github.com/ES2-UFPI/ReciclaAI--grupo-08/blob/lucas%231/core/tests.py |
+| Frontend  | [Maria](https://github.com/astromar2187) | https://github.com/ES2-UFPI/ReciclaAI--grupo-08/blob/dev/FRONT-END/testes/auth.test.tsx |
+
 
 ## Padrões de Projeto
-| Padrão | Descrição de uso | Responsável | 
-|State  | O padrão State foi aplicado ao fluxo de coletas definindo cada estado — pendente, agendada, coletada e finalizada — como um objeto separado, cada um com seu próprio comportamento e regras de transição. Assim, a coleta mantém apenas uma referência ao seu estado atual, e cada estado sabe para quais outros estados pode ir e quais ações pode executar. Isso evita condicionais espalhadas pelo código (if/else, switch) e deixa o fluxo mais organizado, flexível e fácil de manter. | [Geyldson Lucas Mendes](https://github.com/GeyldsonLucas)
+
+| Padrão    | Descrição de uso | Responsável |
+|-----------|------------------|-------------|
+| State     | O padrão State foi aplicado ao fluxo de coletas definindo cada estado — pendente, agendada, coletada e finalizada — como um objeto separado, cada um com seu próprio comportamento e regras de transição. Assim, a coleta mantém apenas uma referência ao seu estado atual, e cada estado sabe para quais outros estados pode ir e quais ações pode executar. Isso evita condicionais espalhadas pelo código (if/else, switch) e deixa o fluxo mais organizado, flexível e fácil de manter. | [Geyldson Lucas Mendes](https://github.com/GeyldsonLucas) |
 | Composite | O padrão Composite foi usado para modelar a relação entre Carga e CargaResíduo tratando ambas como partes de uma estrutura hierárquica. A Carga funciona como um composite, capaz de agrupar vários objetos CargaResíduo, enquanto cada CargaResíduo atua como um componente simples. Isso permite manipular a carga inteira e seus resíduos de forma uniforme — por exemplo, calcular peso total, listar itens ou validar dados — sem precisar diferenciar no código se estamos lidando com um conjunto (Carga) ou com um item individual (CargaResíduo). | [Bernardo Ribeiro](https://github.com/bernardoribeiro13) |
