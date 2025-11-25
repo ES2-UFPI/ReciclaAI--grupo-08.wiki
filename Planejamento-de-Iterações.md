@@ -57,8 +57,6 @@ Exemplo construído a partir dos dados do repositório do projeto QuizMania (ES2
 
 ---
 
-### Sprint Review
-
 # Documentação: Retrospectiva e Encerramento da Iteração I
 
 Este documento registra os resultados e aprendizados da primeira iteração do projeto, cobrindo as reuniões de Sprint Review e Sprint Retrospective.
@@ -169,11 +167,9 @@ Com base nos problemas identificados, a equipe se compromete com as seguintes a�
 |[Busca de Receptores de Recicláveis](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/3)| Eu, como (produtor/coletor) de resíduo reciclável, desejo poder buscar pontos de recepção de resíduos, para que eu possa saber onde entregar meus resíduos | [#42](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/42), [#43](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/43), [#44](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/44) | 15 | [Maria](https://github.com/astromar2187), [Bernardo Ribeiro](https://github.com/bernardoribeiro13) e [Geyldson Lucas Mendes](https://github.com/GeyldsonLucas) | [x] |
 |[Registro de entrega e confirmação de recebimento de coleta](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/45)| Eu como coletor, desejo poder registrar que entreguei uma coleta e desejo que o receptor confirme o recebimento, para que eu possa receber minha recompensa. | [#46](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/46) e [#47](https://github.com/ES2-UFPI/ReciclaAI--grupo-08/issues/47) | 13 | [Maria](https://github.com/astromar2187), [Bernardo Ribeiro](https://github.com/bernardoribeiro13) e [Geyldson Lucas Mendes](https://github.com/GeyldsonLucas) | [x] |
 
-## Sprint Retrospective
+---
 
-### Problemas
-
-Durante esta sprint, enfrentamos atrasos significativos nas entregas do backend, que, somados a uma comunicação limitada entre as equipes, comprometeram diretamente a integração com o frontend. Além disso, falhas recorrentes no script de CI dificultaram e atrasaram o fluxo de pull requests ao longo de grande parte da iteração, impactando o ritmo de desenvolvimento e validação das funcionalidades planejadas.
+# Documentação: Testes e Padrões de Projeto
 
 ## Testes
 
@@ -190,3 +186,30 @@ Durante esta sprint, enfrentamos atrasos significativos nas entregas do backend,
 |-----------|------------------|-------------|
 | State     | O padrão State foi aplicado ao fluxo de coletas definindo cada estado — pendente, agendada, coletada e finalizada — como um objeto separado, cada um com seu próprio comportamento e regras de transição. Assim, a coleta mantém apenas uma referência ao seu estado atual, e cada estado sabe para quais outros estados pode ir e quais ações pode executar. Isso evita condicionais espalhadas pelo código (if/else, switch) e deixa o fluxo mais organizado, flexível e fácil de manter. | [Geyldson Lucas Mendes](https://github.com/GeyldsonLucas) |
 | Composite | O padrão Composite foi usado para modelar a relação entre Carga e CargaResíduo tratando ambas como partes de uma estrutura hierárquica. A Carga funciona como um composite, capaz de agrupar vários objetos CargaResíduo, enquanto cada CargaResíduo atua como um componente simples. Isso permite manipular a carga inteira e seus resíduos de forma uniforme — por exemplo, calcular peso total, listar itens ou validar dados — sem precisar diferenciar no código se estamos lidando com um conjunto (Carga) ou com um item individual (CargaResíduo). | [Bernardo Ribeiro](https://github.com/bernardoribeiro13) |
+
+---
+
+# Documentação: Retrospectiva e Encerramento da Iteração II
+
+Este documento registra os resultados e aprendizados da segunda iteração do projeto, cobrindo as reuniões de Sprint Review e Sprint Retrospective.
+
+---
+
+## Sprint Retrospective
+
+### Problemas
+
+Durante esta sprint, enfrentamos atrasos significativos nas entregas do backend, que, somados a uma comunicação limitada entre as equipes, comprometeram diretamente a integração com o frontend. Além disso, falhas recorrentes no script de CI dificultaram e atrasaram o fluxo de pull requests ao longo de grande parte da iteração, impactando o ritmo de desenvolvimento e validação das funcionalidades planejadas.
+
+
+---
+
+### Avaliação do Desempenho
+
+| Membro | Desempenho | Avaliação |
+|---------|-------------|------------|
+| [Bernardo Ribeiro](https://github.com/bernardoribeiro13) |  |  |
+| [Geyldson Lucas Mendes](https://github.com/GeyldsonLucas) |  |  |
+| [Maria](https://github.com/astromar2187) | Excelente |  |
+
+---
