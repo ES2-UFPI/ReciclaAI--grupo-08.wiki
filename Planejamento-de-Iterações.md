@@ -208,8 +208,8 @@ Durante esta sprint, enfrentamos atrasos significativos nas entregas do backend,
 
 | Membro | Desempenho | Avaliação |
 |---------|-------------|------------|
-| [Bernardo Ribeiro](https://github.com/bernardoribeiro13) |  |  |
-| [Geyldson Lucas Mendes](https://github.com/GeyldsonLucas) |  |  |
-| [Maria](https://github.com/astromar2187) |  |  |
+| [Bernardo Ribeiro](https://github.com/bernardoribeiro13) | Implementou e fechou suas issues, fez testes e padrão de projeto e no geral cumpriu com as obrigações do trabalho. No entanto, atrasou significativamente a entrega dos endpoints e não manteve uma comunicação eficiente de formatos e tipos esperados no backend, comprometendo a integração front-back que poderia ter impedido a apresentação do protótipo. | 0,7  |
+| [Geyldson Lucas Mendes](https://github.com/GeyldsonLucas) | Adotou algumas issues em aberto para si e as entregou com testes e padrão de projeto, fez as implementações de banco conforme necessário e no geral cumpriu com as obrigações do trabalho. No entanto, também não manteve boa comunicação sobre formatos, tipos e endpoints e também atrasou significativamente a entrega, também comprometendo a integração front-back que poderia ter impedido a apresentação do protótipo.  | 0,7 |
+| [Maria](https://github.com/astromar2187) | Cumpriu com sua parte do front + retrabalho devido aos atrasos do back | 1,6 |
 
 ---
